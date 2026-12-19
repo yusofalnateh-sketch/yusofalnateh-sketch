@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Yusuf Al-Nateh 👋
 
-<!--
-**yusofalnateh-sketch/yusofalnateh-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-end developer trainee at **DEVMMND**, focused on building clean, responsive, and practical web interfaces.
 
-Here are some ideas to get you started:
+## What I Know
+- HTML5 & CSS3
+- Tailwind CSS
+- JavaScript (DOM, events, arrays, loops, and conditions)
+- Git & GitHub (branching, commits, and pull requests)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- React (components, state, and modern front-end patterns)
+
+## Contact
+- Email: y.al-nateh@devmmnd.com
+- GitHub: https://github.com/yusofalnateh-sketch
